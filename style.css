@@ -1,0 +1,96 @@
+ body{
+    background-image: url("BgBillion.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+h1{
+    text-align: center;
+    font-size: xxx-large;
+    font-family: cursive;
+    font-weight: bolder;
+    -webkit-text-fill-color: #ffd700;
+    text-shadow: -3px -3px 0 #000000,
+    3px -3px 0 #000000,
+    -3px 3px 0 #000000,
+    3px 3px 0 #000000;
+}
+.social-icons-container{
+    position: absolute;
+    top: 150px;
+    left: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 20;
+    cursor: pointer;
+}
+.social-links{
+    display: block;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0.4px 6px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+    background-color: lightgrey;
+} 
+.social-icon{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+} 
+ /* hover create problem in first second third eight nine check this error  */
+.social-links:hover{
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+} 
+.social-links x{
+    background-color: #000000;
+} 
+
+#box{
+    margin-left: 33%;
+} 
+
+ .main{
+    width: 100px;
+    height: 100px;
+    background-color: #ffffff;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+    transform-style: preserve-3d;
+    border: solid black 2px;
+    margin: 5px;
+    box-shadow: 0.1s ease-in-out,border-color 0.2s ease-in-out;
+} 
+ .main:hover{
+    transform:scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    border-color: #007bff;
+    z-index: 2;
+} 
+
+ .back,.front{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+} 
+
+ .back{
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    transform: rotateY(180deg);
+} 
+
+ .front{
+    background-image: url("main.jpeg");
+    background-size: cover;
+}  
+
